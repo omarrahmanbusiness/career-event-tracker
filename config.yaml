@@ -1,0 +1,18 @@
+# Event Page Monitor — URL Configuration
+#
+# Add or remove pages here without touching any code.
+# Each entry requires:
+#   url:   The full URL to monitor
+#   label: A human-readable name shown in logs and email alerts
+#
+# Optional per-entry fields (reserved for future use):
+#   notes: Free-text annotation for your own reference
+
+pages:
+  - url: https://example.com/events
+    label: "Example Events Page"
+    notes: "Main events listing — watch for new dates"
+
+  - url: https://example.com/tickets
+    label: "Example Ticket Availability"
+    notes: "Ticket sales page — watch for 'available' status"
